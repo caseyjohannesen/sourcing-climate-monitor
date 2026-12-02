@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "generated_at": "2026-11-29T21:13:39.668152+00:00",
+ "generated_at": "2026-12-02T11:41:59.386232+00:00",
  "source": "NOAA OISST v2 High-Res, anomaly vs 1991-2020 daily climatology",
  "resolution_deg": 0.25,
  "grid": {
@@ -278,11 +278,11 @@
  },
  "enso": {
   "season": "ASO 2026",
-  "oni": 2.46,
+  "oni": 2.51,
   "phase": "El Ni\u00f1o",
   "strength": "Very strong",
   "trend": "Strengthening",
-  "delta_3season": 0.66,
+  "delta_3season": 0.71,
   "recent": [
    {
     "season": "MAM 2026",
@@ -306,7 +306,7 @@
    },
    {
     "season": "ASO 2026",
-    "oni": 2.46
+    "oni": 2.51
    }
   ],
   "source": "NOAA CPC Oceanic Nino Index (ERSSTv5, 3-month running mean)"
