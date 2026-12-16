@@ -1,6 +1,6 @@
 {
- "date": "2026-12-14",
- "generated_at": "2026-12-16T06:25:48.219331+00:00",
+ "date": "2026-12-15",
+ "generated_at": "2026-12-16T21:37:41.874746+00:00",
  "source": "NOAA OISST v2 High-Res, anomaly vs 1991-2020 daily climatology",
  "resolution_deg": 0.25,
  "grid": {
@@ -313,9 +313,9 @@
  },
  "stats": {
   "ocean_cells": 691150,
-  "min_c": -9.152,
-  "max_c": 9.935,
-  "mean_c": 0.688,
+  "min_c": -8.122,
+  "max_c": 10.074,
+  "mean_c": 0.6748,
   "clipped_low": 0,
   "clipped_high": 0
  }
